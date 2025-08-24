@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navbar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+    margin: 0;
+    font-family: 'poppins';
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(4, 77, 132); 
+    padding: 10px 20px;
+    color: white;
+}
+
+/* Logo */
+.logo {
+    display: none;
+    color: #2094f3 ;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Navbar links container */
+.navbar-links {
+    display: flex;
+    align-items: center;
+}
+
+/* Common link styles */
+.navbar a {
+    color: white;
+    text-decoration: none;
+     float: right; 
+    padding: 10px 15px;
+    text-align: right;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #0056b3; 
+}
+
+/* Icon links */
+.icon-link i {
+    margin-right: 5px;
+}
+
+/* Dropdown menu */
+.dropdown-item {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #0056b3;
+    min-width: 120px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #004494;
+}
+
+.dropdown-item:hover .dropdown-content {
+    display: block;
+}
+
+/* Contact Us  */
+.contact-us {
+    margin-left: auto; 
+}
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar-links {
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .contact-us {
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .navbar-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .dropdown-item, .contact-us {
+        width: 100%;
+    }
+    
+    .dropdown-item a, .contact-us a {
+        padding: 15px;
+        text-align: left;
+    }
+
+    .dropdown-content {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+    }
+}
+/*navbar1*/
+.navbar1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2094f3;
+    padding: 10px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo Styling */
+.logo1 img {
+    height: 40px; 
+    vertical-align: middle;
+}
+
+/* Centered Navigation Links */
+.nav-links1 {
+    list-style: none;
+    display: flex;
+    color:white;
+    justify-content: center;
+    flex-grow: 1; 
+}
+
+.nav-links1 li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 16px;
+    transition: color 0.3s;
+    font-size: 24px;
+    font-family: 'poppins';
+}
+
+.nav-links1 li a:hover,
+.nav-links1 li a.active {
+    color: white;
+    text-decoration: underline;
+    
+}
+
+/* Right-aligned Icons */
+.nav-icons1 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-icons1 a {
+    color:white;
+    font-size: 18px;
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-icons1 a:hover {
+    color: #007bff;
+}
+
+/* Notification Badge */
+.notification-badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #e51127;
+    color: white;
+    font-size: 10px;
+    border-radius: 50%;
+    padding: 3px 6px;
+}
+
+/* Profile Image */
+.profile-img img {
+    height: 35px; 
+    width: 35px; 
+    border-radius: 50%;
+    border: 2px solid #007bff;
+    display: block;
+}
+
+.hamburger-icon {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .navbar1 {
+        flex-wrap: wrap;
+        padding: 10px 15px;
+    }
+
+    .logo1 {
+        flex-grow: 1;
+    }
+
+    .nav-links1,
+    .nav-icons1 {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        margin-top: 10px;
+    }
+    
+    .nav-links1 li {
+        width: 100%;
+        padding: 8px 0;
+    }
+
+    .nav-links1 li a {
+        display: block;
+        padding: 12px;
+    }
+
+    .nav-icons1 {
+        justify-content: space-around;
+        gap: 0;
+        margin-top: 15px;
+    }
+
+    /* Show links and icons when the responsive class is added by JavaScript */
+    .navbar1.responsive .nav-links1,
+    .navbar1.responsive .nav-icons1 {
+        display: flex;
+    }
+    
+    /* Display the hamburger icon */
+    .hamburger-icon {
+        display: block;
+        cursor: pointer;
+        font-size: 24px;
+        color: white;
+    }
+}
+/*signup*/
+:root {
+    --primary-color: #007bff;
+    --text-color: #333;
+    --subtle-text: #6c757d;
+    --border-color: #dee2e6;
+    --bg-color: #f8f9fa;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.signup-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.left-panel {
+    flex: 1;
+    display: none; /* Hidden by default on mobile */
+}
+
+.left-panel img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.right-panel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-color: var(--white);
+}
+
+.form-content {
+    max-width: 400px;
+    width: 100%;
+}
+
+.form-header {
+    text-align: left;
+    margin-bottom: 2rem;
+}
+
+.form-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-header p {
+    font-size: 1rem;
+    color: var(--subtle-text);
+}
+
+.form-header a.login-link {
+    color: var(--primary-color);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.name-fields {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.name-fields .input-group {
+    flex: 1;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.terms-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.terms-checkbox input[type="checkbox"] {
+    margin-right: 0.5rem;
+    width: auto;
+}
+
+.terms-checkbox label a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.terms-checkbox label a:hover {
+    text-decoration: underline;
+}
+
+.signup-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.signup-button:hover {
+    background-color: #0056b3;
+}
+
+.divider {
+    text-align: center;
+    margin: 2rem 0;
+    position: relative;
+    color: var(--subtle-text);
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 40%;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.divider::before {
+    left: 0;
+}
+
+.divider::after {
+    right: 0;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.social-button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--white);
+    transition: background-color 0.3s ease;
+}
+
+.social-button:hover {
+    background-color: #f1f1f1;
+}
+
+.social-button.facebook {
+    color: #4267B2;
+}
+
+.social-button.google {
+    color: #DB4437;
+}
+
+.social-button.apple {
+    color: #000000;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (min-width: 768px) {
+    .left-panel {
+        display: block; /* Show image panel on larger screens */
+    }
+}
+
+@media (max-width: 767px) {
+    .signup-container {
+        flex-direction: column;
+    }
+
+    .right-panel {
+        padding: 1rem;
+    }
+    
+    .form-content {
+        max-width: none;
+    }
+}
+/*footer*/
+ .footer {
+    background-color: #1b2a39; /* Dark background */
+    color: #ecf0f1; /* Light text color */
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+.footer-container {
+    display: flex; /* Arrange columns horizontally */
+    flex-wrap: wrap; /* Allow columns to wrap on smaller screens */
+    justify-content: space-between; /* Distribute space evenly between columns */
+    max-width: 1200px;
+    margin: 0 auto;
+    font-size: 18px;
+    
+}
+
+.footer-column {
+    flex: 1; /* Allow columns to grow and shrink */
+    min-width: 250px; /* Minimum width for columns before wrapping */
+    margin: 20px;
+}
+
+.portal-logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.portal-logo img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.portal-logo h3 {
+    margin: 0;
+    font-size: 1.5em;
+    color: white;
+}
+.portal-logo p{
+    color:grey
+}
+
+.about-us p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    color:white;
+    gap: 15px; /* Space between social icons */
+    margin-top: 15px;
+}
+
+.social-icons a {
+     color: grey;
+    font-size: 1.5em; /* Size of social icons */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.social-icons i{
+      color: grey;
+
+}
+
+.social-icons a:hover {
+    color: #3498db; /* Hover color for social icons */
+}
+
+.footer-column h4 {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: white; 
+}
+
+.footer-column ul {
+    list-style: none; /* Remove bullet points from lists */
+    padding: 0;
+    color:grey;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+     color: grey;
+}
+
+.footer-column ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+     color: grey;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #3498db;
+}
+
+.contact-us ul li {
+    display: flex;
+    align-items: center;
+}
+
+.contact-us ul li i {
+    margin-right: 10px;
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #34495e;
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Stack columns vertically on smaller screens */
+        align-items: center; /* Center align items */
+    }
+
+    .footer-column {
+        margin: 20px 0;
+        text-align: center;
+        max-width: 90%;
+    }
+
+    .portal-logo {
+        justify-content: center;
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-column h3 {
+        font-size: 1.3em;
+    }
+
+    .social-icons a {
+        font-size: 1.2em;
+    }
+    
+    .footer-bottom p {
+        font-size: 0.8em;
+    }
+}
+ </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#" style="color:  #2094f3;" class="logo"><img src="images/singup.png" alt="Logo"></a>
+      <div class="navbar-links">
+        <div class="dropdown-item">
+            <a href="#" class="icon-link"><i class="fas fa-globe"></i> English <i class="fas fa-caret-down"></i></a>
+        </div>
+        <a href="#" class="icon-link"><i class="fas fa-universal-access"></i>Accessability</a>
+         <div class="contact-us">
+            <a href="contact.html" class="icon-link"><i class="fas fa-phone-alt"></i> Contact Us</a>
+        </div>
+    </div>
+</nav>
+
+ <nav class="navbar1">
+        
+        <div class="logo1">
+            <a href="#"><img src="images/logoimages.png" alt="Logo"></a>
+        </div>
+        <ul class="nav-links1">
+            <li><a href="home.html" >Home </a></li>
+            <li><a href="schemes.html">Schemes </a></li>
+            <li><a href="registration.html">Register Application</a></li>
+        </ul>
+        <div class="nav-icons1">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="#"><i class="fas fa-calendar-alt"></i></a>
+            <a href="#"><i class="fas fa-bell"></i><span class="notification-badge">3</span></a>
+            <a href="#" class="profile-img"><img src="images/girl.jpg" alt="Profile"></a>
+        </div>
+
+        <a href="javascript:void(0);" class="hamburger-icon" onclick="toggleNavbar()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </nav>
+
+    <div class="signup-container">
+       
+        <div class="left-panel">
+            <img src="images/p1.jpg" alt="Beautiful landscape">
+        </div>
+        <div class="right-panel">
+            <div class="form-content">
+                <div class="form-header">
+                    <h2>Sign Up</h2>
+                    <p>Already a member? <a href="login.html" class="login-link">Log in</a></p>
+                </div>
+
+                <form action="#" method="post" class="signup-form">
+                    <div class="name-fields">
+                        <div class="input-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" name="first-name" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" name="last-name" required>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    
+                    <div class="terms-checkbox">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agreed to the <a href="#">Terms and Conditions</a></label>
+                    </div>
+                    
+                  <a href="login.html"><button type="submit" class="signup-button">Sign in</button></a>                </form>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <div class="social-login">
+                    <button class="social-button facebook">
+                        <i class="fab fa-facebook-f"></i> Continue with Facebook
+                    </button>
+                    <button class="social-button google">
+                        <i class="fab fa-google"></i> Continue with Google
+                    </button>
+                    <button class="social-button apple">
+                        <i class="fab fa-apple"></i> Continue with Apple
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+
+     <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column about-us">
+                <div class="portal-logo">
+                    <img src="images/f1.png" alt="Gov Scheme Portal Logo"> <!-- Placeholder logo -->
+                    <h4>Gov Schemes Portal</h4>
+                </div>
+                <p>Your one-stop platform for government welfare Schemes and subsidies. </p>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="home.html">All Schemes</a></li>
+                    <li><a href="home.html">Eligibility checker</a></li>
+                    <li><a href="home.html">Application Status</a></li>
+                    <li><a href="home.html">News & Updates</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column resources">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="home.html">Help & FAQs</a></li>
+                    <li><a href="home.html">Document Guidelines</a></li>
+                    <li><a href="home.html">Application Process</a></li>
+                    <li><a href="home.html">Terms & Conditions</a></li>
+                    <li><a href="home.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-us">
+               <a href="contact.html"> <h4>Contact Us</h4></a>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Government Avenue,  Capital City</li>
+                    <li><i class="fas fa-phone"></i>1800-123-4567</li>
+                    <li><i class="fas fa-envelope"></i>help@govschemes.gov</li>
+                    <li> <i class="fas fa-clock"></i>Mon-fri: 9:00 AM - 5:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Goverment Schemes Portal. All Rights Reserved.</p>
+            <p>This is an official government website. All information provided is subject to verification</p>
+            <p> Accessibility  Terms Of Use  Privacy Policy  Cookie Policy   Sitemap</p>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    </body>
+    </html>

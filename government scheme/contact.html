@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navbar</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#" style="color:  #2094f3;" class="logo"></a>
+      <div class="navbar-links">
+        <div class="dropdown-item">
+            <a href="#" class="icon-link"><i class="fas fa-globe"></i> English <i class="fas fa-caret-down"></i></a>
+        </div>
+        <a href="#" class="icon-link"><i class="fas fa-universal-access"></i>Accessability</a>
+         <div class="contact-us">
+            <a href="contact.html" class="icon-link"><i class="fas fa-phone-alt"></i> Contact Us</a>
+        </div>
+    </div>
+</nav>
+
+ <nav class="navbar1">
+        
+        <div class="logo1">
+            <a href="#"><img src="images/logoimages.png" alt="Logo"></a>
+        </div>
+        <ul class="nav-links1">
+            <li><a href="home.html">Home </a></li>
+            <li><a href="schemes.html">Schemes</a></li>
+            <li><a href="registration.html">Register Application</a></li>
+        </ul>
+        <div class="nav-icons1">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="#"><i class="fas fa-calendar-alt"></i></a>
+            <a href="#"><i class="fas fa-bell"></i><span class="notification-badge">3</span></a>
+            <a href="#" class="profile-img"><img src="images/girl.jpg" alt="Profile"></a>
+        </div>
+
+        <a href="javascript:void(0);" class="hamburger-icon" onclick="toggleNavbar()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </nav>
+    <div class="contact-container">
+        <div class="left-section">
+            <h1 class="contact-title">Contact Us</h1>
+            <img src="images/c1.png" alt="Contact Us image" class="contact-image">
+            <div class="contact-card">
+                <h2>Contact Information</h2>
+                <p>
+                    Say something to start a live chat!
+                </p>
+            </div>
+            <div class="right-section">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="item-text">
+                        <h3>1800 123 4567</h3>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div class="item-text">
+                        <h3>help@govschemes.gov</h3>
+    
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="item-text">
+                        <h3>123 Government Avenue, Capital City</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>  
+        <div class="container">
+        <form action="#" method="post">
+            <!-- First Row -->
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                       
+                        <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                       
+                        <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second Row -->
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                        
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        
+                        <input type="tel" id="number" name="number" placeholder="Number">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Subject and Checkboxes -->
+            <div class="checkbox-group">
+                <p><strong>Select Subject:</strong></p>
+                <label>
+                    <input type="checkbox" name="subject[]" value="general-inquiry">
+                    General Inquiry
+                </label>
+                <label>
+                    <input type="checkbox" name="subject[]" value="call-request">
+                    Call Request
+                </label>
+                <label>
+                    <input type="checkbox" name="subject[]" value="complaint">
+                    Complaint
+                </label>
+            </div>
+            
+            <!-- Message Box -->
+            <div class="message-box">
+                
+                <textarea id="message" name="message" placeholder="Message"></textarea>
+            </div>
+            
+            <!-- Submit Button -->
+            <div class="submit-button-container">
+               <a href="home.html"><button type="submit" class="submit-button">Submit</button></a> 
+            </div>
+        </form>
+    </div> 
+    </div>
+
+     <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column about-us">
+                <div class="portal-logo">
+                    <img src="images/f1.png" alt="Gov Scheme Portal Logo"> <!-- Placeholder logo -->
+                   <a href="home.html"><h4>Gov Schemes Portal</h4></a> 
+                </div>
+                <p>Your one-stop platform for government welfare Schemes and subsidies. </p>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column quick-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="home.html">All Schemes</a></li>
+                    <li><a href="home.html">Eligibility checker</a></li>
+                    <li><a href="home.html">Application Status</a></li>
+                    <li><a href="home.html">News & Updates</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column resources">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="home.html">Help & FAQs</a></li>
+                    <li><a href="home.html">Document Guidelines</a></li>
+                    <li><a href="home.html">Application Process</a></li>
+                    <li><a href="home.html">Terms & Conditions</a></li>
+                    <li><a href="home.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-us">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Government Avenue,  Capital City</li>
+                    <li><i class="fas fa-phone"></i>1800-123-4567</li>
+                    <li><i class="fas fa-envelope"></i>help@govschemes.gov</li>
+                    <li> <i class="fas fa-clock"></i>Mon-fri: 9:00 AM - 5:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Goverment Schemes Portal. All Rights Reserved.</p>
+            <p>This is an official government website. All information provided is subject to verification</p>
+            <p> Accessibility  Terms Of Use  Privacy Policy  Cookie Policy   Sitemap</p>
+        </div>
+    </footer>
+
+
+       <script src="js/script.js"></script>
+</body>
+</html>
